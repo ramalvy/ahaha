@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selamat malam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eb83cc;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            
+        }
+        .card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px 15px 0 0;
+        }
+        .card h1 {
+            color: #e45eb7;
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+        .card p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #d53a47;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+        } 
+        .button:hover {
+            background-color: #b3303b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1></h1>
+        <p> 
+             sayangku, semangat terus ya kerja hari ini, aku tauu mungkin banyak tugas dan capeny ngga main main,
+             tapi aku percaya kamu selalu kasi yang terbaik di setiap hal yang kamu kerjain. ingat, setiap 
+             usaha kamu itu bukan cuma bikin hasil yang kelihatan sekarang, tapi juga membuka jalan buat masa 
+             depan. kalau mulai lelah, tarik napas dalam dalam, ingat ada aku yang selalu 
+             dukung dan bangga sama kamu. kamu hebat, kamu kuat, dan kamu nggak sendirian. aku di sini, selalu jadi 
+             tempat pulang dan penyemangat nomor satu kamu. kerja yang tenang ya, jangan lupa istirahat sebentar 
+             kalau cape. semangat yaaa sayang, kerja itu penting, tapi jangan sampai kamu 
+             terlalu sibuk sampe lupa sama aku, soalnya aku ini aset paling berharga di hidup kamu ahahaha,  i love you more
+             sayang❤️
+        </p>
+    </div>
+<audio autoplay loop>
+    <source src="audio/aaa.mp3" type=" audio/mpeg" />
+  </audio>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.querySelector("audio");
+      const userInteraction = () => {
+        audio.play();
+        document.removeEventListener("click", userInteraction);
+      };
+      document.addEventListener("click", userInteraction);
+    });
+  </script>
+</body>
+</html> 
